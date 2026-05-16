@@ -1,3 +1,27 @@
 <resources>
-    <string name="app_name">MKP Submission</string>
+    <string name="app_name">RnBank</string>
+    <string name="msg_error_password_empty">Password can\'t be empty</string>
+    <string name="msg_error_password_length">Password can\'t be less than 6 chars</string>
+    <string name="msg_error_username_empty">Username can\'t be empty</string>
+    <string name="login_header_message">Manage your finance easily!</string>
+    <string name="label_username">Username</string>
+    <string name="ph_username">Username or email</string>
+    <string name="label_forgot_access">Forgot Access?</string>
+    <string name="label_login">Login</string>
+    <string name="label_biometri">BIOMETRIC LOGIN</string>
+    <string name="label_face_id">Face ID</string>
+    <string name="label_fingerprint">Fingerprint</string>
+    <string name="msg_login_success">Login Success</string>
+    <string name="msg_login_failed">Login Failed\nAccess denied, please check your connection and try again.</string>
+    <string name="label_recent_activity">Recent Activity</string>
+    <string name="label_more">More</string>
+    <string name="label_current_balance">Current Balance</string>
+    <string name="label_monthly_spend">Monthly Spending</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_transfer_success">Transfer Successful</string>
+    <string name="label_transfer_failed">Transfer Failed</string>
+    <string name="label_to">To</string>
+    <string name="created_at">Craeted at</string>
+    <string name="msg_amount_error">Transfer amount can\'t be 0</string>
+    <string name="msg_recipient_error">Please select recipient</string>
 </resources>

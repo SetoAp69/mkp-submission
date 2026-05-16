@@ -21,3 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "MKP Submission"
 include(":app")
+include(":data")
+include(":component")

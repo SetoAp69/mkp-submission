@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="label_search">Search</string>
+    <string name="label_card">Card</string>
+    <string name="label_home">Search</string>
+    <string name="label_notification">Notification</string>
+    <string name="label_menu">Menu</string>
+    <string name="label_wallet">Wallet</string>
+    <string name="label_profile">Profile</string>
+    <string name="msg_error_password_empty">Password can\'t be empty</string>
+    <string name="label_qris">Scan QRIS</string>
+    <string name="label_transfer">Transfer</string>
+    <string name="ph_password">Enter Password</string>
+    <string name="label_transaction">Transaction</string>
+    <string name="label_failed">Failed</string>
+    <string name="label_success">Success</string>
+    <string name="label_confirm">Confirm</string>
+    <string name="label_cancel">Cancel</string>
+    <string name="label_select">Select</string>
+    <string name="label_close">Close</string>
+    <string name="label_select_bank">Select bank</string>
+    <string name="label_recipient_bank">Recipient Bank</string>
+    <string name="label_account_number">Account Number</string>
+    <string name="account_number_length_error">Account number can\'t be less than 10</string>
+    <string name="bank_empty_error">Please select recipient bank</string>
+    <string name="label_add">Add</string>
+    <string name="label_add_recipient">Add recipient</string>
+</resources>
